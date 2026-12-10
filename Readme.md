@@ -119,7 +119,7 @@ Streamlit Web App (app.py)
 
 ```bash
 git clone <https://github.com/Saraswat2906/LSTM_Project.git>
-
+cd LSTM_Project
 ```
 
 2. Install dependencies:
