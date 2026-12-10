@@ -118,8 +118,8 @@ Streamlit Web App (app.py)
 1. Clone the repository:
 
 ```bash
-git clone <https://github.com/Saraswat2906/LSTM_Project.git>
-cd LSTM_Project
+git clone <https://github.com/Saraswat2906/hamlet-next-word-lstm.git>
+cd hamlet-next-word-lstm
 ```
 
 2. Install dependencies:
