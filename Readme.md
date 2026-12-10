@@ -156,5 +156,8 @@ tensorboard --logdir model_record_LSTM/training_logs/tensorboard
 
 ## Evaluation
 
+### Streamlit Ouput
 ![Streamlit Output](image.png)
+
+### Execution Flow of the Project
 ![Process flow](image-1.png)
