@@ -2,7 +2,6 @@
 training_logs/
 *.pkl
 *.keras
-*.pickle
 hamlet.txt
 __pycache__/
 .ipynb_checkpoints/
